@@ -36,8 +36,6 @@ Update the build settings of your csharp project and have it produce "Portable" 
 
 Now symbols are all ready, you can debug like this [1]
 
-If something goes wrong, check `Module` Window in VS. This will be very useful.
-
 ## Potential questions
 
 1. Symbols not loaded: Check `Module` Window in VS. This may happens when there's no pdb file with the same name and path, or the pdb file is not portable format.
